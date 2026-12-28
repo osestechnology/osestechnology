@@ -134,6 +134,65 @@ App que ayuda a las personas mayores a usar el móvil con confianza. Todo es muy
 
 <br clear="both">
 
+## En fase final
+
+Ya funcionan y estoy terminando los últimos detalles.
+
+| Proyecto | Qué es | Tecnología |
+| --- | --- | --- |
+| **OSES ERP** | Gestión completa de la empresa, pensada para Canarias. | PHP, MariaDB |
+| **OSES Bike** | Rutas en bici por toda España, con la seguridad por delante. | Flutter, PHP |
+| **Respira** | Un compañero virtual para los momentos de ansiedad. | Flutter |
+
+### OSES ERP
+
+<img src="img/oses-erp.png" alt="Ilustración de OSES ERP" width="420" align="right">
+
+Programa de gestión al estilo de los grandes ERP: reúne las compras, las ventas, el stock y las facturas de la empresa en un solo sitio, con el IGIC de Canarias.
+
+- Stock, compras y ventas
+- Facturas con IGIC y rectificativas
+- Usuarios con permisos según su puesto
+- Copias de seguridad cifradas
+- Doble factor de autenticación
+
+**Próximamente:** envío de facturas a la Agencia Tributaria y uso en red con varios ordenadores.
+
+**Versión:** 1.1.0
+
+<br clear="both">
+
+### OSES Bike
+
+<img src="img/oses-bike.png" alt="Ilustración de OSES Bike" width="420" align="right">
+
+App para ciclistas con rutas reales de toda España, incluidas Canarias, Baleares, Ceuta y Melilla. Pone la seguridad del ciclista en el centro.
+
+- Rutas y navegación GPS con voz
+- SOS con detección de accidentes
+- Aviso a tus contactos si no llegas
+- Modo rescate para zonas sin cobertura
+- Walkie-talkie de grupo y quedadas
+- Mantenimiento de la bici y autonomía de la eléctrica
+
+**Próximamente:** avisos de tráfico y del tiempo, rutas más seguras y mapas sin conexión.
+
+<br clear="both">
+
+### Respira
+
+<img src="img/respira.png" alt="Ilustración de Respira" width="420" align="right">
+
+App de apoyo para personas con ansiedad, con un compañero virtual que acompaña en los malos momentos. No sustituye la atención de un profesional.
+
+- Compañero virtual que eliges tú
+- Respiración guiada y técnicas de relajación
+- Pulso con la cámara del móvil
+- Escalera de valentía, para avanzar poco a poco
+- Mapa con ayuda cercana
+
+<br clear="both">
+
 ## Contacto
 
 - Correo: [osestechnology@gmail.com](mailto:osestechnology@gmail.com)
