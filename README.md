@@ -17,6 +17,7 @@ Desarrollo software propio en Las Palmas de Gran Canaria con mi marca, **OSES Te
 | **UnHidden Talent** | Plataforma de empleo que conecta talento con empresas. | PHP, MySQL |
 | **FIT OSES** | Entrenamiento y nutrición en el móvil, con voz y pulso en directo. | Flutter, Dart, RevenueCat |
 | **Memoria Conecta** | El móvil fácil y seguro para las personas mayores. | Flutter, Android |
+| **AlmacénSecure** | Control del almacén: qué hay, dónde está, cuándo caduca y a quién se ha enviado. | PHP, MariaDB |
 
 ### OSES SIGS
 
@@ -145,17 +146,6 @@ App que ayuda a las personas mayores a usar el móvil con confianza. Todo es muy
 
 <br clear="both">
 
-## En fase final
-
-Ya funcionan y estoy terminando los últimos detalles.
-
-| Proyecto | Qué es | Tecnología |
-| --- | --- | --- |
-| **AlmacénSecure** | Control del almacén: qué hay, dónde está, cuándo caduca y a quién se ha enviado. | PHP, MariaDB |
-| **OSES ERP** | Gestión completa de la empresa, pensada para Canarias. | PHP, MariaDB |
-| **OSES Bike** | Rutas en bici por toda España, con la seguridad por delante. | Flutter, PHP |
-| **Respira** | Un compañero virtual para los momentos de ansiedad. | Flutter |
-
 ### AlmacénSecure
 
 <img src="img/almacensecure-panel.png" alt="Panel de AlmacénSecure" width="420" align="right">
@@ -178,9 +168,19 @@ No emite facturas: trabaja junto al programa de facturación de la empresa.
 
 **Próximamente:** primera prueba en un almacén real.
 
-**Versión:** 3.8.0
+**Versión:** 3.8.2
 
 <br clear="both">
+
+## En fase final
+
+Ya funcionan y estoy terminando los últimos detalles.
+
+| Proyecto | Qué es | Tecnología |
+| --- | --- | --- |
+| **OSES ERP** | Gestión completa de la empresa, pensada para Canarias. | PHP, MariaDB |
+| **OSES Bike** | Rutas en bici por toda España, con la seguridad por delante. | Flutter, PHP |
+| **Respira** | Un compañero virtual para los momentos de ansiedad. | Flutter |
 
 ### OSES ERP
 
