@@ -75,7 +75,7 @@ Plataforma para que una empresa hable, comparta y guarde lo importante de forma 
 - Copias de seguridad
 - Instalación con XAMPP o Docker
 
-**Versión:** 1.1.1
+**Versión:** 1.1.2
 
 <br clear="both">
 
