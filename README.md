@@ -47,14 +47,15 @@ Una alarma de seguridad para los ordenadores de una empresa. Lee los registros r
 **[▶ Ver el vídeo de OSES CyberHats SOC](https://www.youtube.com/watch?v=EW3WaMvFVe8)**
 
 - Lectura de registros de Linux, Windows, servidores web y cortafuegos
-- Más de 27 reglas de detección relacionadas con MITRE ATT&CK
+- 30 reglas de detección relacionadas con MITRE ATT&CK
+- Instalación en equipos Windows con doble clic
 - Bloqueo automático de atacantes
 - Avisos por Telegram y correo
 - Mapa de ataques en directo
 - Portal para clientes e informes mensuales en PDF
 - Doble factor de autenticación
 
-**Versión:** 3.0.2
+**Versión:** 3.1.1
 
 <br clear="both">
 
