@@ -1,0 +1,146 @@
+<p align="center"><img src="img/portada.png" alt="OSES Technology: software propio para sistemas, empresas y personas" width="100%"></p>
+
+# Hola, soy Eva Oses
+
+Desarrollo software propio en Las Palmas de Gran Canaria con mi marca, **OSES Technology**. Hago programas web en PHP y apps móviles en Flutter, y llevo cada uno de principio a fin: la idea, el diseño, el desarrollo y las pruebas.
+
+**[Ver el portfolio completo en la web](https://osestechnology.github.io/osestechnology/)**
+
+## Proyectos terminados
+
+| Proyecto | Qué es | Tecnología |
+| --- | --- | --- |
+| **OSES SIGS** | Panel web para administrar, vigilar y proteger servidores Windows y Linux. | PHP, MySQL/MariaDB, Windows y Linux |
+| **OSES CyberHats SOC** | Centro de seguridad que detecta ataques en los registros reales de los servidores. | PHP, MariaDB, agentes para Linux y Windows |
+| **CipherDesk Enterprise** | Mensajería cifrada, archivos y contraseñas en un solo sitio para pymes. | PHP, MariaDB, XAMPP o Docker |
+| **OSES Digital Marketing** | Web para empresas con panel propio, adaptable a cada negocio. | PHP, MariaDB |
+| **UnHidden Talent** | Plataforma de empleo que conecta talento con empresas. | PHP, MySQL |
+| **FIT OSES** | Entrenamiento y nutrición en el móvil, con voz y pulso en directo. | Flutter, Dart, RevenueCat |
+| **Memoria Conecta** | El móvil fácil y seguro para las personas mayores. | Flutter, Android |
+
+### OSES SIGS
+
+<img src="img/oses-sigs.png" alt="Ilustración de OSES SIGS" width="420" align="right">
+
+Panel web de administración de servidores. Reúne en un único sitio la vigilancia, la seguridad y las copias de los servidores de una empresa. Tiene su propio instalador y funciona en Windows y en Linux.
+
+- Monitor de servicios con alertas
+- Inventario de equipos y parches mediante agentes para Windows y Linux
+- Auditoría de seguridad de páginas web, con informe en PDF
+- Copias de la configuración de switches y routers
+- Copias de seguridad programadas
+- Doble factor de autenticación (MFA)
+- Instalador web y de consola
+
+**Versión:** 4.1.3
+
+<br clear="both">
+
+### OSES CyberHats SOC
+
+<img src="img/oses-cyberhats-soc.png" alt="Ilustración de OSES CyberHats SOC" width="420" align="right">
+
+Una alarma de seguridad para los ordenadores de una empresa. Lee los registros reales de los servidores, detecta los ataques, avisa al momento y ayuda a responder, con un panel para cada «sombrero» de la ciberseguridad.
+
+- Lectura de registros de Linux, Windows, servidores web y cortafuegos
+- Más de 27 reglas de detección relacionadas con MITRE ATT&CK
+- Bloqueo automático de atacantes
+- Avisos por Telegram y correo
+- Mapa de ataques en directo
+- Portal para clientes e informes mensuales en PDF
+- Doble factor de autenticación
+
+**Versión:** 3.0.2
+
+<br clear="both">
+
+### CipherDesk Enterprise
+
+<img src="img/cipherdesk.png" alt="Ilustración de CipherDesk Enterprise" width="420" align="right">
+
+Plataforma para que una empresa hable, comparta y guarde lo importante de forma privada, y controle su seguridad desde el mismo sitio.
+
+- Mensajería interna cifrada
+- Caja fuerte de archivos
+- Gestor de contraseñas
+- Enlaces seguros que caducan
+- Auditoría y gestión de incidentes
+- Copias de seguridad
+- Instalación con XAMPP o Docker
+
+**Versión:** 1.1.1
+
+<br clear="both">
+
+### OSES Digital Marketing
+
+<img src="img/oses-digital-marketing.png" alt="Ilustración de OSES Digital Marketing" width="420" align="right">
+
+Web corporativa completa que se adapta a la imagen y los servicios de cada negocio, con un panel de administración para gestionar clientes y contenidos.
+
+- Panel de administración
+- Gestión de clientes y consultas
+- Logo y datos de cada empresa
+- Doble factor de autenticación
+- Instalador propio
+
+<br clear="both">
+
+### UnHidden Talent
+
+<img src="img/unhidden-talent.png" alt="Ilustración de UnHidden Talent" width="420" align="right">
+
+Plataforma de empleo pensada para sacar a la luz el talento que suele pasar desapercibido. Pone en contacto a personas que buscan trabajo con empresas que buscan perfiles.
+
+- Perfiles de candidatos y de empresas
+- Publicación de ofertas y candidaturas
+- Plazos de respuesta para que nadie se quede sin contestación
+- Mensajes y entrevistas
+- Instalador web
+
+**Versión:** 29.2
+
+<br clear="both">
+
+### FIT OSES
+
+<img src="img/fit-oses.png" alt="Ilustración de FIT OSES" width="420" align="right">
+
+App de entrenamiento y nutrición con una estética verde neón sobre negro. Ayuda a entrenar, comer mejor y ver el progreso, en español y en inglés.
+
+- Entrenos guiados por voz, con 128 ejercicios
+- 134 recetas, con filtro de alérgenos
+- Escáner de códigos de barras de alimentos
+- Pulso en directo por Bluetooth y Health Connect
+- Diario de comidas y objetivos
+- Versión gratuita y Premium
+
+<br clear="both">
+
+### Memoria Conecta
+
+<img src="img/memoria-conecta.png" alt="Ilustración de Memoria Conecta" width="420" align="right">
+
+App que ayuda a las personas mayores a usar el móvil con confianza. Todo es muy visual, con letra grande y dibujos, y la familia está siempre a un toque.
+
+- Llamadas y WhatsApp a la familia con un toque
+- Botón de alarma y detector de caídas
+- Recordatorio de medicinas y citas médicas
+- Comprobador de mensajes sospechosos y práctica contra estafas
+- Órdenes por voz
+- Juegos de memoria y música
+
+**Versión:** 2.16
+
+<br clear="both">
+
+## Contacto
+
+- Correo: [osestechnology@gmail.com](mailto:osestechnology@gmail.com)
+- YouTube: [@osestechnology](https://www.youtube.com/@osestechnology)
+
+---
+
+Las imágenes son ilustraciones con datos de ejemplo. El código fuente de estos programas es privado y no está publicado aquí.
+
+© 2026 OSES Technology. Todos los derechos reservados.
