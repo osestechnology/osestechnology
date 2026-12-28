@@ -151,9 +151,36 @@ Ya funcionan y estoy terminando los últimos detalles.
 
 | Proyecto | Qué es | Tecnología |
 | --- | --- | --- |
+| **AlmacénSecure** | Control del almacén: qué hay, dónde está, cuándo caduca y a quién se ha enviado. | PHP, MariaDB |
 | **OSES ERP** | Gestión completa de la empresa, pensada para Canarias. | PHP, MariaDB |
 | **OSES Bike** | Rutas en bici por toda España, con la seguridad por delante. | Flutter, PHP |
 | **Respira** | Un compañero virtual para los momentos de ansiedad. | Flutter |
+
+### AlmacénSecure
+
+<img src="img/almacensecure-panel.png" alt="Panel de AlmacénSecure" width="420" align="right">
+
+Programa para llevar un almacén de principio a fin: desde que llega el camión hasta que sale el albarán. Dice qué mercancía hay, en qué estantería está, cuándo caduca y a quién se le ha enviado.
+
+- Stock en tiempo real por almacén, estantería y lote
+- Preparación de pedidos con lector de códigos o con el móvil
+- Lotes y caducidades: sale primero lo que antes caduca
+- Lista de clientes a los que llegó un lote, por si hay que retirarlo
+- Albaranes en PDF, etiquetas con código de barras y envío por correo
+- Compras, devoluciones, recuentos y reposición
+- Carga de artículos y existencias desde Excel
+- Presupuestos con IGIC, IVA y AIEM
+- Permisos según el puesto, doble verificación y registro de actividad
+- Copias de seguridad automáticas y cifradas
+- Instalador web y conexión con otros programas
+
+No emite facturas: trabaja junto al programa de facturación de la empresa.
+
+**Próximamente:** primera prueba en un almacén real.
+
+**Versión:** 3.8.0
+
+<br clear="both">
 
 ### OSES ERP
 
@@ -211,6 +238,6 @@ App de apoyo para personas con ansiedad, con un compañero virtual que acompaña
 
 ---
 
-Las imágenes son ilustraciones con datos de ejemplo. El código fuente de estos programas es privado y no está publicado aquí.
+Las imágenes son ilustraciones o capturas con datos de ejemplo. El código fuente de estos programas es privado y no está publicado aquí.
 
 © 2026 OSES Technology. Todos los derechos reservados.
