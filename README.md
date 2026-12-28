@@ -20,9 +20,11 @@ Desarrollo software propio en Las Palmas de Gran Canaria con mi marca, **OSES Te
 
 ### OSES SIGS
 
-<img src="img/oses-sigs.png" alt="Ilustración de OSES SIGS" width="420" align="right">
+<a href="https://www.youtube.com/watch?v=KXaoJBEHRjw"><img src="https://i.ytimg.com/vi/KXaoJBEHRjw/maxresdefault.jpg" alt="Vídeo de OSES SIGS" width="420" align="right"></a>
 
 Panel web de administración de servidores. Reúne en un único sitio la vigilancia, la seguridad y las copias de los servidores de una empresa. Tiene su propio instalador y funciona en Windows y en Linux.
+
+**[▶ Ver el vídeo de OSES SIGS](https://www.youtube.com/watch?v=KXaoJBEHRjw)**
 
 - Monitor de servicios con alertas
 - Inventario de equipos y parches mediante agentes para Windows y Linux
@@ -38,9 +40,11 @@ Panel web de administración de servidores. Reúne en un único sitio la vigilan
 
 ### OSES CyberHats SOC
 
-<img src="img/oses-cyberhats-soc.png" alt="Ilustración de OSES CyberHats SOC" width="420" align="right">
+<a href="https://www.youtube.com/watch?v=EW3WaMvFVe8"><img src="https://i.ytimg.com/vi/EW3WaMvFVe8/maxresdefault.jpg" alt="Vídeo de OSES CyberHats SOC" width="420" align="right"></a>
 
 Una alarma de seguridad para los ordenadores de una empresa. Lee los registros reales de los servidores, detecta los ataques, avisa al momento y ayuda a responder, con un panel para cada «sombrero» de la ciberseguridad.
+
+**[▶ Ver el vídeo de OSES CyberHats SOC](https://www.youtube.com/watch?v=EW3WaMvFVe8)**
 
 - Lectura de registros de Linux, Windows, servidores web y cortafuegos
 - Más de 27 reglas de detección relacionadas con MITRE ATT&CK
@@ -56,9 +60,11 @@ Una alarma de seguridad para los ordenadores de una empresa. Lee los registros r
 
 ### CipherDesk Enterprise
 
-<img src="img/cipherdesk.png" alt="Ilustración de CipherDesk Enterprise" width="420" align="right">
+<a href="https://www.youtube.com/watch?v=WNwVFudkjnA"><img src="https://i.ytimg.com/vi/WNwVFudkjnA/maxresdefault.jpg" alt="Vídeo de CipherDesk Enterprise" width="420" align="right"></a>
 
 Plataforma para que una empresa hable, comparta y guarde lo importante de forma privada, y controle su seguridad desde el mismo sitio.
+
+**[▶ Ver el vídeo de CipherDesk Enterprise](https://www.youtube.com/watch?v=WNwVFudkjnA)**
 
 - Mensajería interna cifrada
 - Caja fuerte de archivos
@@ -104,9 +110,11 @@ Plataforma de empleo pensada para sacar a la luz el talento que suele pasar desa
 
 ### FIT OSES
 
-<img src="img/fit-oses.png" alt="Ilustración de FIT OSES" width="420" align="right">
+<a href="https://www.youtube.com/watch?v=onfELmr1hhM"><img src="img/fit-oses.png" alt="Ilustración de FIT OSES" width="420" align="right"></a>
 
 App de entrenamiento y nutrición con una estética verde neón sobre negro. Ayuda a entrenar, comer mejor y ver el progreso, en español y en inglés.
+
+**[▶ Ver el vídeo de FIT OSES](https://www.youtube.com/watch?v=onfELmr1hhM)**
 
 - Entrenos guiados por voz, con 128 ejercicios
 - 134 recetas, con filtro de alérgenos
@@ -119,7 +127,7 @@ App de entrenamiento y nutrición con una estética verde neón sobre negro. Ayu
 
 ### Memoria Conecta
 
-<img src="img/memoria-conecta.png" alt="Ilustración de Memoria Conecta" width="420" align="right">
+<a href="https://www.youtube.com/watch?v=2RzXY3HMYDM"><img src="https://i.ytimg.com/vi/2RzXY3HMYDM/maxresdefault.jpg" alt="Vídeo de Memoria Conecta" width="420" align="right"></a>
 
 App que ayuda a las personas mayores a usar el móvil con confianza. Todo es muy visual, con letra grande y dibujos, y la familia está siempre a un toque.
 
