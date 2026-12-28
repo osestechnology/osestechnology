@@ -123,6 +123,8 @@ App de entrenamiento y nutrición con una estética verde neón sobre negro. Ayu
 
 App que ayuda a las personas mayores a usar el móvil con confianza. Todo es muy visual, con letra grande y dibujos, y la familia está siempre a un toque.
 
+**[▶ Ver el vídeo de Memoria Conecta](https://www.youtube.com/watch?v=2RzXY3HMYDM)**
+
 - Llamadas y WhatsApp a la familia con un toque
 - Botón de alarma y detector de caídas
 - Recordatorio de medicinas y citas médicas
