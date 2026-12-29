@@ -153,22 +153,27 @@ App que ayuda a las personas mayores a usar el móvil con confianza. Todo es muy
 Programa para llevar un almacén de principio a fin: desde que llega el camión hasta que sale el albarán. Dice qué mercancía hay, en qué estantería está, cuándo caduca y a quién se le ha enviado.
 
 - Stock en tiempo real por almacén, estantería y lote
-- Preparación de pedidos con lector de códigos o con el móvil
-- Lotes y caducidades: sale primero lo que antes caduca
+- Preparación de pedidos con lector, con el móvil o con hoja impresa
+- Lotes y caducidades: sale primero lo que toca, con FEFO, FIFO o LIFO
 - Lista de clientes a los que llegó un lote, por si hay que retirarlo
 - Albaranes en PDF, etiquetas con código de barras y envío por correo
-- Compras, devoluciones, recuentos y reposición
+- Inventario que se lleva solo con compras, ventas y devoluciones, y comprobación final al contar
+- Informes en PDF, resumen para dirección y análisis DAFO
+- Compras, devoluciones y reposición
 - Carga de artículos y existencias desde Excel
 - Presupuestos con IGIC, IVA y AIEM
-- Permisos según el puesto, doble verificación y registro de actividad
+- Menú y permisos según el puesto, doble verificación y registro de quién hizo qué
+- El logo de cada empresa en el programa y en sus documentos
 - Copias de seguridad automáticas y cifradas
 - Instalador web y conexión con otros programas
+
+[Ver el vídeo](https://osestechnology.github.io/osestechnology/almacensecure.html)
 
 No emite facturas: trabaja junto al programa de facturación de la empresa.
 
 **Próximamente:** primera prueba en un almacén real.
 
-**Versión:** 3.8.2
+**Versión:** 3.13.0
 
 <br clear="both">
 
