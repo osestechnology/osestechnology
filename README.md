@@ -148,7 +148,7 @@ App que ayuda a las personas mayores a usar el móvil con confianza. Todo es muy
 
 ### AlmacénSecure
 
-<img src="img/almacensecure-panel.png" alt="Panel de AlmacénSecure" width="420" align="right">
+<a href="https://www.youtube.com/watch?v=LEHpot59ogg"><img src="img/almacensecure-portada.jpg" alt="Vídeo de AlmacénSecure" width="420" align="right"></a>
 
 Programa para llevar un almacén de principio a fin: desde que llega el camión hasta que sale el albarán. Dice qué mercancía hay, en qué estantería está, cuándo caduca y a quién se le ha enviado.
 
@@ -167,7 +167,7 @@ Programa para llevar un almacén de principio a fin: desde que llega el camión 
 - Copias de seguridad automáticas y cifradas
 - Instalador web y conexión con otros programas
 
-[Ver el vídeo](https://osestechnology.github.io/osestechnology/almacensecure.html)
+**[▶ Ver el vídeo de AlmacénSecure](https://www.youtube.com/watch?v=LEHpot59ogg)**
 
 No emite facturas: trabaja junto al programa de facturación de la empresa.
 
